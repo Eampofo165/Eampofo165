@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+My name is elliot ampofo, im currently studying at leeds beckett uni.
 <!--
 **Eampofo165/Eampofo165** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
